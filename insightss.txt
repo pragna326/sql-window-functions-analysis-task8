@@ -1,0 +1,5 @@
+1. Customer ranking analysis shows that top-performing customers vary by region, indicating region-specific sales concentration.
+
+2. Month-over-Month growth analysis reveals seasonal fluctuations in sales, with certain months experiencing significant increases and occasional declines.
+
+3. Product-level ranking highlights that a small number of products consistently dominate sales within each category, especially in the Technology category.
